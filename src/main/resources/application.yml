@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/foodliner}
+    username: ${SPRING_DATASOURCE_USERNAME:foodliner}
+    password: ${SPRING_DATASOURCE_PASSWORD:foodliner}
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+  output:
+    ansi:
+      enabled: ALWAYS

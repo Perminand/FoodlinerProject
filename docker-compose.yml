@@ -1,0 +1,17 @@
+services:
+
+  foodLiner-db:
+    container_name: foodliner_db_container
+    image: postgres:16-alpine
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_PASSWORD=foodliner
+      - POSTGRES_USER=foodliner
+      - POSTGRES_DB=foodliner
+    volumes:
+      - foodLiner-db-volume:/home/foodliner/app/db
+
+
+volumes:
+  foodLiner-db-volume:

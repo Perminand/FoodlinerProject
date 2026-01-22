@@ -1,0 +1,27 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1
+      author: perminov
+      changes:
+        - sqlFile:
+            path: changes/V001_create-orders-table.sql
+            relativeToChangelogFile: true
+            comments: "create table order"
+
+  - changeSet:
+      id: 2
+      author: perminov
+      changes:
+        - sqlFile:
+            path: changes/V002_create-routers-table.sql
+            relativeToChangelogFile: true
+            comments: "create table routers"
+
+  - changeSet:
+      id: 3
+      author: perminov
+      changes:
+        - sqlFile:
+            path: changes/V003_create-routers_orders-table.sql
+            relativeToChangelogFile: true
+            comments: "create table routers_orders"
