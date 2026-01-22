@@ -1,4 +1,4 @@
-package ru.perminov.foodLiner.dto;
+package ru.perminov.foodLiner.dto.router;
 
 import ru.perminov.foodLiner.model.Crew;
 import ru.perminov.foodLiner.model.Order;
@@ -6,9 +6,7 @@ import ru.perminov.foodLiner.model.Order;
 import java.util.Set;
 import java.util.UUID;
 
-public record RouterDto (
-
-        UUID id,
+public record RouterDtoNew(
 
         String name,
 

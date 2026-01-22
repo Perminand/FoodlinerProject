@@ -36,7 +36,7 @@ public class Car {
     private String model;
 
     @NotBlank
-    private String GosNomer;
+    private String gosNomer;
 
     @Override
     public boolean equals(Object o) {

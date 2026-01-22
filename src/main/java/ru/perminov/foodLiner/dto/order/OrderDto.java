@@ -1,4 +1,4 @@
-package ru.perminov.foodLiner.dto;
+package ru.perminov.foodLiner.dto.order;
 
 import java.util.UUID;
 

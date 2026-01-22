@@ -11,6 +11,8 @@ public record CarDto(
 
         String brand,
 
-        String GosNomer
+        String model,
+
+        String gosNomer
 ) {
 }

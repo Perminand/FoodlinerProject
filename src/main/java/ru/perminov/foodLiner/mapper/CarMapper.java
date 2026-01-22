@@ -5,7 +5,7 @@ import ru.perminov.foodLiner.dto.car.CarDto;
 import ru.perminov.foodLiner.dto.car.CarDtoNew;
 import ru.perminov.foodLiner.model.Car;
 
-@Mapper
+@Mapper(componentModel = "spring")
 public interface CarMapper {
 
     Car toCar(CarDto carDto);
